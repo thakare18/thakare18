@@ -61,7 +61,7 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
     </td>
     <td align="center" width="95">
       <a href="https://twitter.com/thakare_18">
-        <img src="https://img.icons8.com/?size=100&id=phOKFKYpe00C&format=png&color=000000" width="40" alt="Twitter"/>
+        <img src="https://img.icons8.com/?size=100&id=YfCbGWCWcuar&format=png&color=000000" width="40" alt="Twitter"/>
         <br/><sub><b>X (Twitter)</b></sub>
       </a>
     </td>
