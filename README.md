@@ -209,6 +209,9 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 ### Cloud & DevOps
 
+
+### Cloud & DevOps
+
 <table>
   <tr>
     <td align="center" width="95">
@@ -243,6 +246,14 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
       <img src="https://skillicons.dev/icons?i=vercel" width="45" height="45" alt="Vercel"/>
       <br/><sub><b>Vercel</b></sub>
     </td>
+    <td align="center" width="95">
+      <img src="https://cdn.simpleicons.org/render/46E3B7" width="45" height="45" alt="Render"/>
+      <br/><sub><b>Render</b></sub>
+    </td>
+    <td align="center" width="95">
+      <img src="https://skillicons.dev/icons?i=netlify" width="45" height="45" alt="Netlify"/>
+      <br/><sub><b>Netlify</b></sub>
+    </td>
   </tr>
 </table>
 
@@ -252,6 +263,7 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
   <img src="https://img.shields.io/badge/Application%20Load%20Balancer-232F3E?style=flat-square"/>
   <img src="https://img.shields.io/badge/CloudWatch-232F3E?style=flat-square"/>
 </p>
+
 
 ### AI & Machine Learning
 
