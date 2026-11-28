@@ -61,8 +61,8 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
     </td>
     <td align="center" width="95">
       <a href="https://twitter.com/thakare_18">
-        <img src="https://skillicons.dev/icons?i=twitter" width="40" alt="Twitter"/>
-        <br/><sub><b>Twitter</b></sub>
+        <img src="https://img.icons8.com/?size=100&id=phOKFKYpe00C&format=png&color=000000" width="40" alt="Twitter"/>
+        <br/><sub><b>X (Twitter)</b></sub>
       </a>
     </td>
     <td align="center" width="95">
@@ -101,12 +101,12 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
       <br/><sub><b>Go</b></sub>
     </td>
     <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=c" width="45" height="45" alt="C"/>
-      <br/><sub><b>C</b></sub>
-    </td>
-    <td align="center" width="95">
       <img src="https://skillicons.dev/icons?i=cpp" width="45" height="45" alt="C++"/>
       <br/><sub><b>C++</b></sub>
+    </td>
+    <td align="center" width="95">
+      <img src="https://skillicons.dev/icons?i=c" width="45" height="45" alt="C"/>
+      <br/><sub><b>C</b></sub>
     </td>
   </tr>
 </table>
@@ -205,10 +205,6 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
     <td align="center" width="78">
       <img src="https://skillicons.dev/icons?i=mongodb" width="34" height="34" alt="MongoDB"/>
       <br/><sub><b>MongoDB</b></sub>
-    </td>
-    <td align="center" width="78">
-      <img src="https://skillicons.dev/icons?i=mysql" width="34" height="34" alt="MySQL"/>
-      <br/><sub><b>MySQL</b></sub>
     </td>
     <td align="center" width="78">
       <img src="https://skillicons.dev/icons?i=redis" width="34" height="34" alt="Redis"/>
@@ -379,21 +375,14 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 ---
 
+
 ## GitHub Analytics
 
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=thakare18&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thakare18&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages"/>
-
-</div>
-
-<div align="center">
-
-  <img width="100%" src="https://streak-stats.demolab.com/?user=thakare18&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
+<p align="center">
+  <img width="32%" src="https://github-readme-stats.vercel.app/api?username=thakare18&show_icons=true&theme=github_dark&hide_border=false&rank_icon=github" alt="GitHub Stats"/>
+  <img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thakare18&layout=compact&theme=github_dark&hide_border=false&langs_count=8" alt="Most Used Languages"/>
+  <img width="32%" src="https://streak-stats.demolab.com/?user=thakare18&theme=github-dark-blue&hide_border=false" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
@@ -401,32 +390,16 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 <p align="center">
   <a href="https://leetcode.com/u/thakare18/">
-    <img src="https://img.shields.io/badge/LeetCode-thakare18-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Profile"/>
+    <img src="https://img.shields.io/badge/LeetCode-thakare18-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Profile"/>
   </a>
 </p>
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>Problem Solving Statistics</h3>
-      <a href="https://leetcode.com/u/thakare18/">
-        <img width="100%" src="https://leetcard.jacoblin.cool/thakare18?theme=dark&font=Ubuntu&border=0&radius=8" alt="LeetCode Solved Problems"/>
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>Achievement Badges</h3>
-      <a href="https://leetcode.com/u/thakare18/">
-        <img width="100%" src="https://leetcode-badge-showcase.vercel.app/api?username=thakare18&theme=github-dark&animated=false" alt="LeetCode Badges"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<h3 align="center">Submission Activity</h3>
-
 <p align="center">
   <a href="https://leetcode.com/u/thakare18/">
-    <img width="100%" src="https://leetcard.jacoblin.cool/thakare18?theme=dark&font=Ubuntu&ext=heatmap&border=0" alt="LeetCode Submission Heatmap"/>
+    <img width="48%" src="https://leetcard.jacoblin.cool/thakare18?theme=dark&font=Ubuntu&ext=heatmap&border=0&radius=8" alt="LeetCode Statistics and Submission Activity"/>
+  </a>
+  <a href="https://leetcode.com/u/thakare18/">
+    <img width="34%" src="https://leetcode-badge-showcase.vercel.app/api?username=thakare18&theme=github-dark&animated=false" alt="LeetCode Achievement Badges"/>
   </a>
 </p>
 
