@@ -19,7 +19,7 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 - Currently working on **scalable backend systems, event-driven microservices and intelligent applications powered by vector search and RAG.**
 
-- Currently learning **Advanced System Design, Distributed Systems, Backend Performance Optimization and Cloud Architecture.**
+- Currently learning **Distributed Systems, Backend Performance Optimization and Cloud Architecture.**
 
 - Looking to collaborate on **open-source projects in backend engineering, distributed systems, AI infrastructure and developer tools.**
 
@@ -386,25 +386,20 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 ---
 
+
 ## LeetCode Analytics
 
 <p align="center">
   <a href="https://leetcode.com/u/thakare18/">
-    <img src="https://img.shields.io/badge/LeetCode-thakare18-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Profile"/>
+    <img width="450" src="https://leetcard.jacoblin.cool/thakare18?theme=dark&font=Ubuntu&ext=heatmap&border=0&radius=8" alt="LeetCode Statistics"/>
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/thakare18/">
+    <img width="280" src="https://leetcode-badge-showcase.vercel.app/api?username=thakare18&theme=github-dark&animated=false" alt="LeetCode Badges"/>
   </a>
 </p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/thakare18/">
-    <img width="48%" src="https://leetcard.jacoblin.cool/thakare18?theme=dark&font=Ubuntu&ext=heatmap&border=0&radius=8" alt="LeetCode Statistics and Submission Activity"/>
-  </a>
-  <a href="https://leetcode.com/u/thakare18/">
-    <img width="34%" src="https://leetcode-badge-showcase.vercel.app/api?username=thakare18&theme=github-dark&animated=false" alt="LeetCode Achievement Badges"/>
-  </a>
-</p>
-
 ---
-
 <p align="center">
   <i>Design. Develop. Optimize. Scale.</i>
 </p>
+
