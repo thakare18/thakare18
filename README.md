@@ -152,8 +152,6 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 ### Backend Development & Messaging
 
-### Backend Development & Messaging
-
 <table>
   <tr>
     <td align="center" width="78">
@@ -181,11 +179,11 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
       <br/><sub><b>JWT</b></sub>
     </td>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/oauth/FFFFFF" width="34" height="34" alt="OAuth 2.0"/>
+      <img src="https://img.icons8.com/?size=100&id=bE8ZrfPfmv9V&format=png&color=000000" width="34" height="34" alt="OAuth 2.0"/>
       <br/><sub><b>OAuth</b></sub>
     </td>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/postman/FF6C37" width="34" height="34" alt="REST APIs"/>
+      <img src="https://img.icons8.com/?size=100&id=21888&format=png&color=000000" width="34" height="34" alt="REST APIs"/>
       <br/><sub><b>REST APIs</b></sub>
     </td>
   </tr>
@@ -193,15 +191,12 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
     <td align="center" width="78">
       <img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" width="34" height="34" alt="Event-Driven"/>
       <br/><sub><b>Event-Driven</b></sub>
-    </td>
-    <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/docker/2496ED" width="34" height="34" alt="Microservices"/>
+     <td align="center" width="85">
+      <img src="https://i.postimg.cc/bNn2VcxB/image.png" height="32" alt="Microservices"/>
       <br/><sub><b>Microservices</b></sub>
     </td>
   </tr>
 </table>
-
-### Databases & Caching
 
 ### Databases & Caching
 
@@ -220,7 +215,7 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
       <br/><sub><b>Redis</b></sub>
     </td>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/pinecone/FFFFFF" width="34" height="34" alt="Pinecone"/>
+      <img src="https://i.postimg.cc/gk1Pg1Y7/Pinecone.png" width="34" height="34" alt="Pinecone"/>
       <br/><sub><b>Pinecone</b></sub>
     </td>
     <td align="center" width="78">
@@ -233,9 +228,6 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
     </td>
   </tr>
 </table>
-
-
-### Cloud & DevOps
 
 ### Cloud & DevOps
 
@@ -284,26 +276,23 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
   </tr>
   <tr>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/amazonelasticcontainerregistry/FF9900" width="34" height="34" alt="AWS ECR"/>
+      <img src="https://i.postimg.cc/KYbcN4FN/Screenshot-2026-11-28-215026.png" width="34" height="34" alt="AWS ECR"/>
       <br/><sub><b>AWS ECR</b></sub>
     </td>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/amazonecs/FF9900" width="34" height="34" alt="ECS Fargate"/>
+      <img src="https://i.postimg.cc/Dwk7vmSH/Screenshot-2026-11-28-215245.png" width="34" height="34" alt="ECS Fargate"/>
       <br/><sub><b>ECS</b></sub>
     </td>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/awselasticloadbalancing/FF9900" width="34" height="34" alt="Load Balancer"/>
+      <img src="https://img.icons8.com/?size=100&id=97184&format=png&color=000000" width="34" height="34" alt="Load Balancer"/>
       <br/><sub><b>ALB</b></sub>
     </td>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/amazoncloudwatch/FF9900" width="34" height="34" alt="CloudWatch"/>
+      <img src="https://i.postimg.cc/tR8s6q1s/image.png" width="34" height="34" alt="CloudWatch"/>
       <br/><sub><b>CloudWatch</b></sub>
     </td>
   </tr>
 </table>
-
-
-### AI & Machine Learning
 
 ### AI & Machine Learning
 
@@ -338,22 +327,14 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
       <br/><sub><b>Vector DB</b></sub>
     </td>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/apache/FFFFFF" width="34" height="34" alt="RAG"/>
+      <img src="https://i.postimg.cc/bvkY0p1j/Rag.png" width="34" height="34" alt="RAG"/>
       <br/><sub><b>RAG</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/langgraph/FFFFFF" width="34" height="34" alt="LangGraph"/>
+      <img src="https://i.postimg.cc/nVYjbYsd/lang-Graph.png" width="34" height="34" alt="LangGraph"/>
       <br/><sub><b>LangGraph</b></sub>
-    </td>
-    <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="34" height="34" alt="HNSW"/>
-      <br/><sub><b>HNSW</b></sub>
-    </td>
-    <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="34" height="34" alt="KD Tree"/>
-      <br/><sub><b>KD Tree</b></sub>
     </td>
   </tr>
 </table>
