@@ -378,14 +378,19 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 ## GitHub Analytics
 
-<p align="center">
-  <img width="32%" src="https://github-readme-stats.vercel.app/api?username=thakare18&show_icons=true&theme=github_dark&hide_border=false&rank_icon=github" alt="GitHub Stats"/>
-  <img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thakare18&layout=compact&theme=github_dark&hide_border=false&langs_count=8" alt="Most Used Languages"/>
-  <img width="32%" src="https://streak-stats.demolab.com/?user=thakare18&theme=github-dark-blue&hide_border=false" alt="GitHub Contribution Streak"/>
-</p>
-
----
-
+<table align="center">
+<tr>
+<td width="33%" align="center" valign="middle">
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=thakare18&show_icons=true&theme=github_dark&hide_border=false&hide_rank=true&custom_title=GitHub%20Stats&card_width=320&line_height=28&text_bold=true&include_all_commits=true&number_format=long&cache_seconds=21600" alt="GitHub Stats"/>
+</td>
+<td width="33%" align="center" valign="middle">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thakare18&layout=compact&theme=github_dark&hide_border=false&langs_count=8&card_width=250&cache_seconds=21600" alt="Most Used Languages"/>
+</td>
+<td width="33%" align="center" valign="middle">
+<img width="100%" src="https://streak-stats.demolab.com/?user=thakare18&theme=github-dark-blue&hide_border=false&card_width=320&card_height=205" alt="GitHub Contribution Streak"/>
+</td>
+</tr>
+</table>
 
 ## LeetCode Analytics
 
@@ -398,8 +403,8 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
     <img width="280" src="https://leetcode-badge-showcase.vercel.app/api?username=thakare18&theme=github-dark&animated=false" alt="LeetCode Badges"/>
   </a>
 </p>
+
 ---
 <p align="center">
   <i>Design. Develop. Optimize. Scale.</i>
 </p>
-
