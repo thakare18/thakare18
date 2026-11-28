@@ -152,150 +152,211 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 ### Backend Development & Messaging
 
+### Backend Development & Messaging
+
 <table>
   <tr>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="45" height="45" alt="Node.js"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="34" height="34" alt="Node.js"/>
       <br/><sub><b>Node.js</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=express" width="45" height="45" alt="Express.js"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=express" width="34" height="34" alt="Express.js"/>
       <br/><sub><b>Express.js</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=go" width="45" height="45" alt="Go"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=go" width="34" height="34" alt="Go"/>
       <br/><sub><b>Go</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=rabbitmq" width="45" height="45" alt="RabbitMQ"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=rabbitmq" width="34" height="34" alt="RabbitMQ"/>
       <br/><sub><b>RabbitMQ</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/socketdotio/FFFFFF" width="34" height="34" alt="WebSockets"/>
+      <br/><sub><b>WebSockets</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/jsonwebtokens/FFFFFF" width="34" height="34" alt="JWT"/>
+      <br/><sub><b>JWT</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/oauth/FFFFFF" width="34" height="34" alt="OAuth 2.0"/>
+      <br/><sub><b>OAuth</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/postman/FF6C37" width="34" height="34" alt="REST APIs"/>
+      <br/><sub><b>REST APIs</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" width="34" height="34" alt="Event-Driven"/>
+      <br/><sub><b>Event-Driven</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/docker/2496ED" width="34" height="34" alt="Microservices"/>
+      <br/><sub><b>Microservices</b></sub>
     </td>
   </tr>
 </table>
 
-<p>
-  <img src="https://img.shields.io/badge/REST%20APIs-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Microservices-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/WebSockets-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/JWT-161B22?style=flat-square&logo=jsonwebtokens"/>
-  <img src="https://img.shields.io/badge/OAuth%202.0-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Event--Driven%20Architecture-161B22?style=flat-square"/>
-</p>
+### Databases & Caching
 
 ### Databases & Caching
 
 <table>
   <tr>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=mongodb" width="45" height="45" alt="MongoDB"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=mongodb" width="34" height="34" alt="MongoDB"/>
       <br/><sub><b>MongoDB</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=mysql" width="45" height="45" alt="MySQL"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=mysql" width="34" height="34" alt="MySQL"/>
       <br/><sub><b>MySQL</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=redis" width="45" height="45" alt="Redis"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=redis" width="34" height="34" alt="Redis"/>
       <br/><sub><b>Redis</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/pinecone/FFFFFF" width="34" height="34" alt="Pinecone"/>
+      <br/><sub><b>Pinecone</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/databricks/FF3621" width="34" height="34" alt="Vector DB"/>
+      <br/><sub><b>Vector DB</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/mysql/FFFFFF" width="34" height="34" alt="SQL"/>
+      <br/><sub><b>SQL</b></sub>
     </td>
   </tr>
 </table>
 
-<p>
-  <img src="https://img.shields.io/badge/Pinecone-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Vector%20Databases-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square"/>
-</p>
 
 ### Cloud & DevOps
-
 
 ### Cloud & DevOps
 
 <table>
   <tr>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=aws" width="45" height="45" alt="AWS"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=aws" width="34" height="34" alt="AWS"/>
       <br/><sub><b>AWS</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=gcp" width="45" height="45" alt="Google Cloud"/>
-      <br/><sub><b>Google Cloud</b></sub>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=gcp" width="34" height="34" alt="Google Cloud"/>
+      <br/><sub><b>GCP</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=docker" width="45" height="45" alt="Docker"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=docker" width="34" height="34" alt="Docker"/>
       <br/><sub><b>Docker</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=nginx" width="45" height="45" alt="Nginx"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=nginx" width="34" height="34" alt="Nginx"/>
       <br/><sub><b>Nginx</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=grafana" width="45" height="45" alt="Grafana"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=grafana" width="34" height="34" alt="Grafana"/>
       <br/><sub><b>Grafana</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=heroku" width="45" height="45" alt="Heroku"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=heroku" width="34" height="34" alt="Heroku"/>
       <br/><sub><b>Heroku</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=cloudflare" width="45" height="45" alt="Cloudflare"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=cloudflare" width="34" height="34" alt="Cloudflare"/>
       <br/><sub><b>Cloudflare</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=vercel" width="45" height="45" alt="Vercel"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=vercel" width="34" height="34" alt="Vercel"/>
       <br/><sub><b>Vercel</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://cdn.simpleicons.org/render/46E3B7" width="45" height="45" alt="Render"/>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/render/46E3B7" width="34" height="34" alt="Render"/>
       <br/><sub><b>Render</b></sub>
     </td>
-    <td align="center" width="95">
-      <img src="https://skillicons.dev/icons?i=netlify" width="45" height="45" alt="Netlify"/>
+    <td align="center" width="78">
+      <img src="https://skillicons.dev/icons?i=netlify" width="34" height="34" alt="Netlify"/>
       <br/><sub><b>Netlify</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/amazonelasticcontainerregistry/FF9900" width="34" height="34" alt="AWS ECR"/>
+      <br/><sub><b>AWS ECR</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/amazonecs/FF9900" width="34" height="34" alt="ECS Fargate"/>
+      <br/><sub><b>ECS</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/awselasticloadbalancing/FF9900" width="34" height="34" alt="Load Balancer"/>
+      <br/><sub><b>ALB</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/amazoncloudwatch/FF9900" width="34" height="34" alt="CloudWatch"/>
+      <br/><sub><b>CloudWatch</b></sub>
     </td>
   </tr>
 </table>
 
-<p>
-  <img src="https://img.shields.io/badge/AWS%20ECR-232F3E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ECS%20Fargate-232F3E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Application%20Load%20Balancer-232F3E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/CloudWatch-232F3E?style=flat-square"/>
-</p>
 
+### AI & Machine Learning
 
 ### AI & Machine Learning
 
 <table>
   <tr>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="45" height="45" alt="Gemini API"/>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="34" height="34" alt="Gemini API"/>
       <br/><sub><b>Gemini API</b></sub>
     </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="45" height="45" alt="Hugging Face"/>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="34" height="34" alt="Hugging Face"/>
       <br/><sub><b>Hugging Face</b></sub>
     </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/langchain/6DAE9D" width="45" height="45" alt="LangChain"/>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/langchain/6DAE9D" width="34" height="34" alt="LangChain"/>
       <br/><sub><b>LangChain</b></sub>
     </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="45" height="45" alt="Streamlit"/>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="34" height="34" alt="Streamlit"/>
       <br/><sub><b>Streamlit</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/google/FFFFFF" width="34" height="34" alt="Embeddings"/>
+      <br/><sub><b>Embeddings</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/semanticuireact/35BDB2" width="34" height="34" alt="Semantic Search"/>
+      <br/><sub><b>Semantic Search</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/databricks/FF3621" width="34" height="34" alt="Vector Database"/>
+      <br/><sub><b>Vector DB</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/apache/FFFFFF" width="34" height="34" alt="RAG"/>
+      <br/><sub><b>RAG</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/langgraph/FFFFFF" width="34" height="34" alt="LangGraph"/>
+      <br/><sub><b>LangGraph</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="34" height="34" alt="HNSW"/>
+      <br/><sub><b>HNSW</b></sub>
+    </td>
+    <td align="center" width="78">
+      <img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="34" height="34" alt="KD Tree"/>
+      <br/><sub><b>KD Tree</b></sub>
     </td>
   </tr>
 </table>
-
-<p>
-  <img src="https://img.shields.io/badge/RAG-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/LangGraph-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Embeddings-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Semantic%20Search-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/HNSW-161B22?style=flat-square"/>
-  <img src="https://img.shields.io/badge/KD%20Tree-161B22?style=flat-square"/>
-</p>
 
 ### Developer Tools & Testing
 
