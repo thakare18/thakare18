@@ -376,15 +376,15 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 ---
 
 
-## GitHub Analytics
+## GitHub Analytic
 
 <table align="center">
 <tr>
 <td width="33%" align="center" valign="middle">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=thakare18&show_icons=true&theme=github_dark&hide_border=false&hide_rank=true&custom_title=GitHub%20Stats&card_width=320&line_height=28&text_bold=true&include_all_commits=true&number_format=long&cache_seconds=21600" alt="GitHub Stats"/>
+<img width="100%" src="https://github-readme-stats-two-tawny-59.vercel.app/api?username=thakare18&show_icons=true&theme=github_dark&hide_border=false&hide_rank=true&custom_title=GitHub%20Stats&card_width=320&line_height=28&text_bold=true&include_all_commits=true&number_format=long&cache_seconds=21600" alt="GitHub Stats"/>
 </td>
 <td width="33%" align="center" valign="middle">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thakare18&layout=compact&theme=github_dark&hide_border=false&langs_count=8&card_width=250&cache_seconds=21600" alt="Most Used Languages"/>
+  <img width="100%" src="https://github-readme-stats-two-tawny-59.vercel.app/api/top-langs/?username=thakare18&layout=compact&theme=github_dark&hide_border=false&langs_count=8&card_width=250&cache_seconds=21600" alt="Most Used Languages"/>
 </td>
 <td width="33%" align="center" valign="middle">
 <img width="100%" src="https://streak-stats.demolab.com/?user=thakare18&theme=github-dark-blue&hide_border=false&card_width=320&card_height=205" alt="GitHub Contribution Streak"/>
@@ -392,11 +392,16 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 </tr>
 </table>
 
+
 ## LeetCode Analytics
 
 <p align="center">
   <a href="https://leetcode.com/u/thakare18/">
-    <img width="450" src="https://leetcard.jacoblin.cool/thakare18?theme=dark&font=Ubuntu&ext=heatmap&border=0&radius=8" alt="LeetCode Statistics"/>
+    <img width="160" height="39" src="https://leetinfo-api.vercel.app/api/badge?username=thakare18&stat=streak&label=%F0%9F%94%A5&color=orange" alt="LeetCode Live Streak"/>
+  </a>
+  <br/>
+  <a href="https://leetcode.com/u/thakare18/">
+    <img width="450" src="https://leetcard.jacoblin.cool/thakare18?theme=dark&font=Ubuntu&ext=heatmap&border=0&radius=8&cache=0" alt="LeetCode Statistics"/>
   </a>
   &nbsp;
   <a href="https://leetcode.com/u/thakare18/">
