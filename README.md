@@ -397,8 +397,10 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 <p align="center">
   <a href="https://leetcode.com/u/thakare18/">
-    <img width="160" height="39" src="https://leetinfo-api.vercel.app/api/badge?username=thakare18&stat=streak&label=%F0%9F%94%A5&color=orange" alt="LeetCode Live Streak"/>
-  </a>
+  <img width="160" height="39"
+       src="https://img.shields.io/badge/🔥-93%20days-orange?style=flat"
+       alt="LeetCode Live Streak"/>
+</a>
   <br/>
   <a href="https://leetcode.com/u/thakare18/">
     <img width="450" src="https://leetcard.jacoblin.cool/thakare18?theme=dark&font=Ubuntu&ext=heatmap&border=0&radius=8&cache=0" alt="LeetCode Statistics"/>
