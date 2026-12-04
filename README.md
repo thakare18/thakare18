@@ -7,7 +7,6 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=thakare18&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/thakare18?label=GitHub%20Followers&style=flat&logo=github" alt="GitHub Followers"/>
   <a href="https://twitter.com/thakare_18">
     <img src="https://img.shields.io/twitter/follow/thakare_18?logo=twitter&style=flat" alt="Twitter Followers"/>
   </a>
