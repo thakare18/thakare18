@@ -71,7 +71,7 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
       </a>
     </td>
     <td align="center" width="95">
-      <a href="https://www.geeksforgeeks.org/profile/thakare18">
+      <a href="https://www.geeksforgeeks.org/profile/thakare18?tab=activity">
         <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="40" alt="GeeksforGeeks"/>
         <br/><sub><b>GeeksforGeeks</b></sub>
       </a>
