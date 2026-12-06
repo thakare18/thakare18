@@ -188,8 +188,12 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
   </tr>
   <tr>
     <td align="center" width="78">
-      <img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" width="34" height="34" alt="Event-Driven"/>
+      <img src="https://img.icons8.com/?size=100&id=0xtJeWoZpO4K&format=png&color=000000" width="34" height="34" alt="Event-Driven"/>
       <br/><sub><b>Event-Driven</b></sub>
+      <td align="center" width="78">
+  <img src="https://img.icons8.com/?size=100&id=fOhLNqGJsUbJ&format=png&color=000000" width="34" height="34" alt="Apache Kafka"/>
+  <br/><sub><b>Apache Kafka</b></sub>
+</td>
      <td align="center" width="85">
       <img src="https://i.postimg.cc/bNn2VcxB/image.png" height="32" alt="Microservices"/>
       <br/><sub><b>Microservices</b></sub>
@@ -397,7 +401,7 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 <p align="center">
   <a href="https://leetcode.com/u/thakare18/">
   <img width="160" height="39"
-       src="https://img.shields.io/badge/🔥-93%20days-orange?style=flat"
+       src="https://img.shields.io/badge/🔥-97%20days-orange?style=flat"
        alt="LeetCode Live Streak"/>
 </a>
   <br/>
