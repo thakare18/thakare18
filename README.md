@@ -401,7 +401,7 @@ Software Developer | Backend Engineering | Microservices | AI & RAG Systems
 <p align="center">
   <a href="https://leetcode.com/u/thakare18/">
   <img width="160" height="39"
-       src="https://img.shields.io/badge/🔥-105%20days-orange?style=flat"
+       src="https://img.shields.io/badge/🔥-110%20days-orange?style=flat"
        alt="LeetCode Live Streak"/>
 </a>
   <br/>
